@@ -1,0 +1,22 @@
+#BlueJ class context
+#Wed Dec 30 14:37:19 MYT 2026
+comment0.target=Patient
+comment1.target=java.lang.String toString()
+comment10.params=age
+comment10.target=void setAge(int)
+comment2.target=Patient()
+comment3.params=patientName status illness medication appointmentDate doctorName patientID age
+comment3.target=Patient(java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, int, int)
+comment4.params=patientName
+comment4.target=void setPatientName(java.lang.String)
+comment5.params=status
+comment5.target=void setStatus(java.lang.String)
+comment6.params=illness
+comment6.target=void setIllness(java.lang.String)
+comment7.params=medication
+comment7.target=void setMedication(java.lang.String)
+comment8.params=appointmentDate
+comment8.target=void setAppointmentDate(java.lang.String)
+comment9.params=doctorName
+comment9.target=void setDoctorName(java.lang.String)
+numComments=11
