@@ -8,7 +8,7 @@ public class Main {
         int age;
         
         JOptionPane.showMessageDialog(null, "Hello testing");
-        name = JOptionPane.showInputDialog("Name pls: ");
+        name = JOptionPane.showInputDialog("Enter Your Name Here: ");
         age = Integer.parseInt(JOptionPane.showInputDialog("Age: "));
         
         JOptionPane.showMessageDialog(null, "name " + name);
